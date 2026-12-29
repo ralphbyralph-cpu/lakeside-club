@@ -1,0 +1,142 @@
+{
+  "outputDirectory": "public",
+  "buildCommand": "node build.mjs",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/governance/:path*",
+      "destination": "/documents/",
+      "permanent": true
+    },
+    {
+      "source": "/board-of-directors/:path*",
+      "destination": "/board/",
+      "permanent": true
+    },
+    {
+      "source": "/events/:path*",
+      "destination": "/meetings/",
+      "permanent": true
+    },
+    {
+      "source": "/news/:path*",
+      "destination": "/meetings/",
+      "permanent": true
+    },
+    {
+      "source": "/242-2/:path*",
+      "destination": "/runway/",
+      "permanent": true
+    },
+    {
+      "source": "/architectural-review/:path*",
+      "destination": "/building/",
+      "permanent": true
+    },
+    {
+      "source": "/arc-guidelines/:path*",
+      "destination": "/building/",
+      "permanent": true
+    },
+    {
+      "source": "/payment-options/:path*",
+      "destination": "/pay-dues/",
+      "permanent": true
+    },
+    {
+      "source": "/community-bulletin-board/:path*",
+      "destination": "/bulletin-board/",
+      "permanent": true
+    },
+    {
+      "source": "/general-announcements/:path*",
+      "destination": "/bulletin-board/",
+      "permanent": true
+    },
+    {
+      "source": "/neighborhood-watch/:path*",
+      "destination": "/bulletin-board/",
+      "permanent": true
+    },
+    {
+      "source": "/garage-sales/:path*",
+      "destination": "/bulletin-board/",
+      "permanent": true
+    },
+    {
+      "source": "/lost-found-pets/:path*",
+      "destination": "/bulletin-board/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/08/eagles-crest-signed-bylaws-2.pdf",
+      "destination": "/files/bylaws.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/08/articles-of-incorporation-2.pdf",
+      "destination": "/files/articles-of-incorporation.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/08/road-easement-2.pdf",
+      "destination": "/files/road-easement.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/09/HPSCAN_20260914193218039_2026-09-14_193436705.pdf",
+      "destination": "/files/fine-schedule.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/08/fifth-amended-and-restated-ccrs.pdf-v2-2.pdf",
+      "destination": "/files/ccrs-fifth-amended-restated-v2.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/08/fifth-amended-ccrs-2.pdf",
+      "destination": "/files/ccrs-fifth-amended.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/08/fourth-amended-and-restated-ccrs-2.pdf",
+      "destination": "/files/ccrs-fourth-amended-restated.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/08/third-amended-and-restated-ccrs-recorded-03.19.21-2.pdf",
+      "destination": "/files/ccrs-third-amended-restated-2021.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/10/20180227-First-Amendment-to-the-Second-Amended-and-Restated-Declaration-of-CCRs-with-Road-Users-Agreement.pdf",
+      "destination": "/files/ccrs-second-first-amendment-2018.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/10/20061211-Second-Amended-and-Restated-Declaration-of-CCRs-and-Restrictions-with-Road-Users-Agreement.pdf",
+      "destination": "/files/ccrs-second-amended-restated-2006.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/09/Updated-Building-Guildelines-Cover-Letter-7.25.26.pdf",
+      "destination": "/files/building-guidelines-letter.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/09/Building-Application-Forms.pdf",
+      "destination": "/files/building-application.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/09/Design-Review-Guidelines-Checklist.pdf",
+      "destination": "/files/design-review-checklist.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/09/ARC-Build-timeline-2021.3-1.pdf",
+      "destination": "/files/build-timeline.pdf",
+      "permanent": true
+    }
+  ]
+}
