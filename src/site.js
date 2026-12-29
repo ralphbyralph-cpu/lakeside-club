@@ -16,5 +16,12 @@
     const w = Math.acos((Math.sin(-0.833 * R) - Math.sin(lat * R) * Math.sin(dec)) / (Math.cos(lat * R) * Math.cos(dec))) / R;
     return new Date((noon + (rise ? -w : w) / 360 - 2440587.5) * 864e5).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Denver' });
   };
+  // Today's date at the club, such as December 29th, 2026.
+  const date = d => {
+    const [month, day, year] = ['month', 'day', 'year'].map(k => d.toLocaleDateString('en-US', { [k]: k === 'month' ? 'long' : 'numeric', timeZone: 'America/Denver' }));
+    const end = day > 3 && day < 21 ? 'th' : ['th', 'st', 'nd', 'rd'][day % 10] || 'th';
+    return `${month} ${day}${end}, ${year}`;
+  };
+  document.querySelectorAll('[data-date]').forEach(e => e.textContent = date(new Date()));
   document.querySelectorAll('[data-sun]').forEach(e => e.textContent = sun(e.dataset.sun === 'rise'));
 }

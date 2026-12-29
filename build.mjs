@@ -85,7 +85,7 @@ const page = (slug, p) => {
 <a class="skip" href="#main">Skip to content</a>
 <div class="sky ${home ? 'home' : pic ? 'sub' : 'sub flat'}">${pic ? `<picture>${img(pic[0], pic[1], true)}</picture>` : ''}
 <header><button class="btn menu" id="open" aria-label="Open menu"><i></i><span>Menu</span></button><a class="mark" href="@/">${mark}Lakeside Club</a><a class="btn" href="@/pay-dues/">Pay dues</a></header>
-${home ? `<h1>Morning comes across the lake</h1><div class="today"><span><b data-sun="rise">&nbsp;</b>Sunrise today</span><span><b data-sun="set">&nbsp;</b>Sunset today</span></div>` : `<div class="say"><div class="w"><h1>${p.title}</h1><p>${p.lead}</p></div></div>`}</div>
+${home ? `<h1>Morning comes across the lake</h1><div class="today"><p data-date>&nbsp;</p><span><b data-sun="rise">&nbsp;</b>Sunrise</span><span><b data-sun="set">&nbsp;</b>Sunset</span></div>` : `<div class="say"><div class="w"><h1>${p.title}</h1><p>${p.lead}</p></div></div>`}</div>
 <main id="main">${p.body}</main>
 <footer><div class="w"><div class="g"><div><h2>Lakeside Club</h2><p>Managed by ${O.name}<br>${O.street}, ${O.city}</p><p>${tel}</p></div>${[NAV.slice(0, 5), NAV.slice(5)].map(n => `<ul>${n.map(([u, t]) => `<li><a href="@/${u}/">${t}</a></li>`).join('')}</ul>`).join('')}</div><p class="c">© ${today.slice(0, 4)} Lakeside Club HOA</p></div></footer>
 <dialog id="menu" aria-label="Menu"><button class="btn" id="shut">Close</button><ul>${NAV.map(([u, t]) => `<li><a href="@/${u}/"${u === slug ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul></dialog>
