@@ -111,7 +111,7 @@ else {
   fs.writeFileSync('public/robots.txt', LIVE ? `User-agent: *\nAllow: /\nSitemap: ${HOST}/sitemap.xml\n` : 'User-agent: *\nDisallow: /\n');
   const moved = { governance: 'documents', 'board-of-directors': 'board', events: 'meetings', news: 'meetings', '242-2': 'runway', 'architectural-review': 'building', 'arc-guidelines': 'building', 'payment-options': 'pay-dues', 'community-bulletin-board': 'bulletin-board', 'general-announcements': 'bulletin-board', 'neighborhood-watch': 'bulletin-board', 'garage-sales': 'bulletin-board', 'lost-found-pets': 'bulletin-board' };
   fs.writeFileSync('vercel.json', JSON.stringify({ outputDirectory: 'public', buildCommand: 'node build.mjs', trailingSlash: true, redirects: [
-    ...Object.entries(moved).map(([a, b]) => ({ source: `/${a}/:path*`, destination: `/${b}/`, permanent: true })),
+    ...Object.entries(moved).flatMap(([a, b]) => [`/${a}`, `/${a}/(.*)`].map(source => ({ source, destination: `/${b}/`, permanent: true }))),
     ...DOCS.map(d => ({ source: new URL(d.old).pathname, destination: `/files/${d.file}.pdf`, permanent: true }))] }, null, 2) + '\n');
 }
 console.log(Object.keys(P).length, 'pages written to', out);

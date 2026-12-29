@@ -4,67 +4,132 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/governance/:path*",
+      "source": "/governance",
       "destination": "/documents/",
       "permanent": true
     },
     {
-      "source": "/board-of-directors/:path*",
+      "source": "/governance/(.*)",
+      "destination": "/documents/",
+      "permanent": true
+    },
+    {
+      "source": "/board-of-directors",
       "destination": "/board/",
       "permanent": true
     },
     {
-      "source": "/events/:path*",
+      "source": "/board-of-directors/(.*)",
+      "destination": "/board/",
+      "permanent": true
+    },
+    {
+      "source": "/events",
       "destination": "/meetings/",
       "permanent": true
     },
     {
-      "source": "/news/:path*",
+      "source": "/events/(.*)",
       "destination": "/meetings/",
       "permanent": true
     },
     {
-      "source": "/242-2/:path*",
+      "source": "/news",
+      "destination": "/meetings/",
+      "permanent": true
+    },
+    {
+      "source": "/news/(.*)",
+      "destination": "/meetings/",
+      "permanent": true
+    },
+    {
+      "source": "/242-2",
       "destination": "/runway/",
       "permanent": true
     },
     {
-      "source": "/architectural-review/:path*",
+      "source": "/242-2/(.*)",
+      "destination": "/runway/",
+      "permanent": true
+    },
+    {
+      "source": "/architectural-review",
       "destination": "/building/",
       "permanent": true
     },
     {
-      "source": "/arc-guidelines/:path*",
+      "source": "/architectural-review/(.*)",
       "destination": "/building/",
       "permanent": true
     },
     {
-      "source": "/payment-options/:path*",
+      "source": "/arc-guidelines",
+      "destination": "/building/",
+      "permanent": true
+    },
+    {
+      "source": "/arc-guidelines/(.*)",
+      "destination": "/building/",
+      "permanent": true
+    },
+    {
+      "source": "/payment-options",
       "destination": "/pay-dues/",
       "permanent": true
     },
     {
-      "source": "/community-bulletin-board/:path*",
+      "source": "/payment-options/(.*)",
+      "destination": "/pay-dues/",
+      "permanent": true
+    },
+    {
+      "source": "/community-bulletin-board",
       "destination": "/bulletin-board/",
       "permanent": true
     },
     {
-      "source": "/general-announcements/:path*",
+      "source": "/community-bulletin-board/(.*)",
       "destination": "/bulletin-board/",
       "permanent": true
     },
     {
-      "source": "/neighborhood-watch/:path*",
+      "source": "/general-announcements",
       "destination": "/bulletin-board/",
       "permanent": true
     },
     {
-      "source": "/garage-sales/:path*",
+      "source": "/general-announcements/(.*)",
       "destination": "/bulletin-board/",
       "permanent": true
     },
     {
-      "source": "/lost-found-pets/:path*",
+      "source": "/neighborhood-watch",
+      "destination": "/bulletin-board/",
+      "permanent": true
+    },
+    {
+      "source": "/neighborhood-watch/(.*)",
+      "destination": "/bulletin-board/",
+      "permanent": true
+    },
+    {
+      "source": "/garage-sales",
+      "destination": "/bulletin-board/",
+      "permanent": true
+    },
+    {
+      "source": "/garage-sales/(.*)",
+      "destination": "/bulletin-board/",
+      "permanent": true
+    },
+    {
+      "source": "/lost-found-pets",
+      "destination": "/bulletin-board/",
+      "permanent": true
+    },
+    {
+      "source": "/lost-found-pets/(.*)",
       "destination": "/bulletin-board/",
       "permanent": true
     },
