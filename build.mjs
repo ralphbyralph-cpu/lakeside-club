@@ -74,7 +74,7 @@ P.contact = { title: 'Contact', lead: 'Western Mountains Property Management run
 P['404'] = { title: 'Page not found', lead: 'That page has moved or doesn’t exist.', body: `<section class="sec light paper"><div class="w">${rows(NAV.map(([u, n]) => [n, '', `@/${u}/`]))}</div></section>` };
 
 const page = (slug, p) => {
-  const home = !slug, nav = `<nav aria-label="Most used"><a href="@/documents/">Documents</a><a href="@/building/">Building on your lot</a><a href="@/meetings/">Meetings</a><a href="@/bulletin-board/">Bulletin board</a></nav>`;
+  const home = !slug;
   const title = home ? 'Lakeside Club, Lakeside, Montana' : `${p.title} | Lakeside Club`, desc = p.desc || p.lead, url = `${HOST}/${slug ? slug + '/' : ''}`;
   const pic = home ? ['sunrise', 'Sunrise over Flathead Lake, seen from Lakeside Club'] : p.photo;
   return `<!DOCTYPE html>
@@ -85,7 +85,7 @@ const page = (slug, p) => {
 <a class="skip" href="#main">Skip to content</a>
 <div class="sky ${home ? 'home' : pic ? 'sub' : 'sub flat'}">${pic ? `<picture>${img(pic[0], pic[1], true)}</picture>` : ''}
 <header><button class="btn menu" id="open" aria-label="Open menu"><i></i><span>Menu</span></button><a class="mark" href="@/">${mark}Lakeside Club</a><a class="btn" href="@/pay-dues/">Pay dues</a></header>
-${home ? `<h1>Morning comes across the lake</h1><div class="today"><div><span><b data-sun="rise">&nbsp;</b>Sunrise today</span><span><b data-sun="set">&nbsp;</b>Sunset</span></div>${nav}</div>` : `<div class="say"><div class="w"><h1>${p.title}</h1><p>${p.lead}</p></div></div>`}</div>
+${home ? `<h1>Morning comes across the lake</h1><div class="today"><span><b data-sun="rise">&nbsp;</b>Sunrise today</span><span><b data-sun="set">&nbsp;</b>Sunset today</span></div>` : `<div class="say"><div class="w"><h1>${p.title}</h1><p>${p.lead}</p></div></div>`}</div>
 <main id="main">${p.body}</main>
 <footer><div class="w"><div class="g"><div><h2>Lakeside Club</h2><p>Managed by ${O.name}<br>${O.street}, ${O.city}</p><p>${tel}</p></div>${[NAV.slice(0, 5), NAV.slice(5)].map(n => `<ul>${n.map(([u, t]) => `<li><a href="@/${u}/">${t}</a></li>`).join('')}</ul>`).join('')}</div><p class="c">© ${today.slice(0, 4)} Lakeside Club HOA</p></div></footer>
 <dialog id="menu" aria-label="Menu"><button class="btn" id="shut">Close</button><ul>${NAV.map(([u, t]) => `<li><a href="@/${u}/"${u === slug ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul></dialog>
